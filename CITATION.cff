@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
-title: "TITLE OF YOUR PAPER (update before making repo public)"
+title: "An Explainable Machine Learning Framework for Early Prediction of Schedule Delays in Agile Software Projects"
 authors:
   - family-names: "Imtiaz"
     given-names: "Muqadas"

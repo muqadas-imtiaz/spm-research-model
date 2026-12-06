@@ -1,6 +1,7 @@
 # Sprint Delay Prediction (SPM Research Model)
 
-> **Status:** Manuscript in preparation. Title: _TO BE UPDATED_.
+> **Paper:** An Explainable Machine Learning Framework for Early Prediction of Schedule Delays in Agile Software Projects  
+> **Status:** Manuscript in preparation.
 
 Code and results for predicting whether an agile sprint will be **closed late**
 (`Complete_Date > End_Date`) from information available **at sprint start**,
