@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "TITLE OF YOUR PAPER (update before making repo public)"
+authors:
+  - family-names: "Imtiaz"
+    given-names: "Muqadas"
+repository-code: "https://github.com/muqadas-imtiaz/spm-research-model"
+license: MIT
+date-released: "2026-12-06"
+# After the paper is accepted, add:
+# doi: "10.xxxx/xxxxx"
+# preferred-citation: { type: article, title: "...", journal: "...", year: 20XX }
